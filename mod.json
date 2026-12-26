@@ -1,0 +1,26 @@
+{
+	"geode": "5.11.2",
+	"gd": {
+		"win": "2.2081"
+	},
+	"id": "local.frame-perfect-counter",
+	"name": "FP Counter BETA v1.2 for 2.2081",
+	"version": "v1.2.0",
+	"developer": "local",
+	"description": "Counts the timing window of every input in your last best run.",
+	"settings": {
+		"tps": {
+			"type": "int",
+			"name": "TPS",
+			"description": "Must match the TPS the game really runs at (240 without a TPS bypass). Used to convert frames into Hz.",
+			"default": 240,
+			"min": 1,
+			"max": 100000
+		}
+	},
+	"resources": {
+		"sprites": [
+			"fp-button.png"
+		]
+	}
+}
